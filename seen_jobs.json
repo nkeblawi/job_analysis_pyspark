@@ -1,0 +1,637 @@
+{
+  "accenture federal services|ai / ml engineer": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "AI / ML Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|ai architect": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "AI Architect",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data scientist (foundry application)": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Data Scientist (Foundry Application)",
+    "org": "Accenture Federal Services"
+  },
+  "mantech international|senior database engineer": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Senior Database Engineer",
+    "org": "ManTech International"
+  },
+  "crosscountry consulting|associate director- data strategy, enterprise reporting and implementation": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Associate Director- Data Strategy, Enterprise Reporting and Implementation",
+    "org": "CrossCountry Consulting"
+  },
+  "erg|clean air act engineer": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Clean Air Act Engineer",
+    "org": "ERG"
+  },
+  "crosscountry consulting|manager - private equity analytics": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Manager - Private Equity Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "crosscountry consulting|associate director- private equity analytics": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Associate Director- Private Equity Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "erg|senior environmental engineer or scientist (site remediation)": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Senior Environmental Engineer or Scientist (Site Remediation)",
+    "org": "ERG"
+  },
+  "securities and exchange commission|data scientist (ai)": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "DATA SCIENTIST (AI)",
+    "org": "Securities and Exchange Commission"
+  },
+  "department of state - agency wide|data scientist": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Data Scientist",
+    "org": "Department of State - Agency Wide"
+  },
+  "dhs headquarters|program analyst (data analytics)": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Program Analyst (Data Analytics)",
+    "org": "DHS Headquarters"
+  },
+  "national oceanic and atmospheric administration|physical scientist": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Physical Scientist",
+    "org": "National Oceanic and Atmospheric Administration"
+  },
+  "erg|municipal senior water/wastewater engineer": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "Municipal Senior Water/Wastewater Engineer",
+    "org": "ERG"
+  },
+  "commander, navy installations command|financial management analyst": {
+    "first_seen": "2026-04-01 06:13 AM",
+    "title": "FINANCIAL MANAGEMENT ANALYST",
+    "org": "Commander, Navy Installations Command"
+  },
+  "accenture federal services|forward data engineer": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Forward Data Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|cloud platform architect": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Cloud Platform Architect",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|senior business analyst": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Senior Business Analyst",
+    "org": "Accenture Federal Services"
+  },
+  "occupational safety and health administration|supervisory statistician / supervisory data scientist": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Supervisory Statistician / Supervisory Data Scientist",
+    "org": "Occupational Safety and Health Administration"
+  },
+  "national telecommunications and information administration|general engineer": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "General Engineer",
+    "org": "National Telecommunications and Information Administration"
+  },
+  "national transportation safety board|interdisciplinary engineer (recorder specialist)  direct-hire": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Interdisciplinary Engineer (Recorder Specialist)  DIRECT-HIRE",
+    "org": "National Transportation Safety Board"
+  },
+  "naval sea systems command|electrical engineer": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "ELECTRICAL ENGINEER",
+    "org": "Naval Sea Systems Command"
+  },
+  "house of representatives|software engineer ii": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Software Engineer II",
+    "org": "House of Representatives"
+  },
+  "erg|senior azure systems engineer (gcc high / cmmc)": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Senior Azure Systems Engineer (GCC High / CMMC)",
+    "org": "ERG"
+  },
+  "erg|water/wastewater engineer": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Water/Wastewater Engineer",
+    "org": "ERG"
+  },
+  "mantech international|senior geoint analyst": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Senior GEOINT Analyst",
+    "org": "ManTech International"
+  },
+  "mantech international|executive director, enterprise it platforms": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Executive Director, Enterprise IT Platforms",
+    "org": "ManTech International"
+  },
+  "mantech international|executive director - enterprise it standards": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Executive Director - Enterprise IT Standards",
+    "org": "ManTech International"
+  },
+  "drug enforcement administration|deputy assistant administrator, intelligence": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Deputy Assistant Administrator, Intelligence",
+    "org": "Drug Enforcement Administration"
+  },
+  "erg|power platform management analyst/sharepoint site owner": {
+    "first_seen": "2026-04-02 10:31 AM",
+    "title": "Power Platform Management Analyst/SharePoint Site Owner",
+    "org": "ERG"
+  },
+  "crosscountry consulting|director- financial due diligence analytics": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Director- Financial Due Diligence Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "res (renewable energy systems)|electrical engineer iii": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Electrical Engineer III",
+    "org": "RES (Renewable Energy Systems)"
+  },
+  "crosscountry consulting|manager- financial due diligence analytics": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Manager- Financial Due Diligence Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "crosscountry consulting|associate director- financial due diligence analytics": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Associate Director- Financial Due Diligence Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "erg|water engineer and lca analyst": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Water Engineer and LCA Analyst",
+    "org": "ERG"
+  },
+  "accenture federal services|custom software engineer": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Custom Software Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|microsoft power platform app maker (developer/engineer)": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Microsoft Power Platform App Maker (Developer/Engineer)",
+    "org": "Accenture Federal Services"
+  },
+  "mantech international|technical solutions director": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Technical Solutions Director",
+    "org": "ManTech International"
+  },
+  "accenture federal services|cloud platform engineer": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Cloud Platform Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "mantech international|digital engineering lead": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Digital Engineering Lead",
+    "org": "ManTech International"
+  },
+  "bureau of industry and security|information technology specialist": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Information Technology Specialist",
+    "org": "Bureau of Industry and Security"
+  },
+  "naval facilities engineering systems command|senior supervisory engineer/technical area director": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "SENIOR SUPERVISORY ENGINEER/TECHNICAL AREA DIRECTOR",
+    "org": "Naval Facilities Engineering Systems Command"
+  },
+  "re tech advisors|director, performance engineering & commissioning": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "Director, Performance Engineering & Commissioning",
+    "org": "RE Tech Advisors"
+  },
+  "mantech international|sar imagery scientist": {
+    "first_seen": "2026-05-13 10:12 AM",
+    "title": "SAR Imagery Scientist",
+    "org": "ManTech International"
+  },
+  "accenture federal services|data scientist": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Data Scientist",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data architect": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Data Architect",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|senior decision analyst": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Senior Decision Analyst",
+    "org": "Accenture Federal Services"
+  },
+  "defense logistics agency|physical scientist": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Physical Scientist",
+    "org": "Defense Logistics Agency"
+  },
+  "mantech international|technical investigative analyst": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Technical Investigative Analyst",
+    "org": "ManTech International"
+  },
+  "crosscountry consulting|associate director - data strategy, enterprise reporting and implementation": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Associate Director - Data Strategy, Enterprise Reporting and Implementation",
+    "org": "CrossCountry Consulting"
+  },
+  "erg|occupational safety and health data analyst": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Occupational Safety and Health Data Analyst",
+    "org": "ERG"
+  },
+  "mantech international|manager technical projects": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Manager Technical Projects",
+    "org": "ManTech International"
+  },
+  "crosscountry consulting|associate director \u2013 finance transformation (private equity)": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Associate Director \u2013 Finance Transformation (Private Equity)",
+    "org": "CrossCountry Consulting"
+  },
+  "erg|mid-level water and wastewater engineer": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Mid-Level Water and Wastewater Engineer",
+    "org": "ERG"
+  },
+  "offices, boards and divisions|data scientist": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Data Scientist",
+    "org": "Offices, Boards and Divisions"
+  },
+  "library of congress|data scientist": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Data Scientist",
+    "org": "Library of Congress"
+  },
+  "administrative office of the u.s. courts|information technology specialist (solution train engineer)": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Information Technology Specialist (Solution Train Engineer)",
+    "org": "Administrative Office of the U.S. Courts"
+  },
+  "office of management and budget|scientist (program examiner) - interdisciplinary": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Scientist (Program Examiner) - Interdisciplinary",
+    "org": "Office of Management and Budget"
+  },
+  "national institutes of health|scientific program analyst": {
+    "first_seen": "2026-05-21 02:27 PM",
+    "title": "Scientific Program Analyst",
+    "org": "National Institutes of Health"
+  },
+  "accenture federal services|ai engineer": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "AI Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data engineer": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "Data Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "excella|senior consultant data analyst": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "Senior Consultant Data Analyst",
+    "org": "Excella"
+  },
+  "national institute of standards and technology|cloud administrator": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "Cloud Administrator",
+    "org": "National Institute of Standards and Technology"
+  },
+  "commodity futures trading commission|it specialist (data engineer)": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "IT Specialist (Data Engineer)",
+    "org": "Commodity Futures Trading Commission"
+  },
+  "office of the secretary|operations data scientist": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "Operations Data Scientist",
+    "org": "Office of the Secretary"
+  },
+  "customs and border protection|supervisory computer scientist": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "Supervisory Computer Scientist",
+    "org": "Customs and Border Protection"
+  },
+  "national telecommunications and information administration|supervisory general engineer": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "Supervisory General Engineer",
+    "org": "National Telecommunications and Information Administration"
+  },
+  "naval sea systems command|supervisory general engineer": {
+    "first_seen": "2026-05-29 08:32 AM",
+    "title": "SUPERVISORY GENERAL ENGINEER",
+    "org": "Naval Sea Systems Command"
+  },
+  "national institutes of health|health scientist (data science)": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Health Scientist (Data Science)",
+    "org": "National Institutes of Health"
+  },
+  "accenture federal services|tevv / ai assurance engineer": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "TEVV / AI Assurance Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "nuclear regulatory commission|senior it specialist (data identity protection)": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Senior IT Specialist (Data Identity Protection)",
+    "org": "Nuclear Regulatory Commission"
+  },
+  "centers for medicare & medicaid services|it specialist (artificial intelligence)": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "IT Specialist (Artificial Intelligence)",
+    "org": "Centers for Medicare & Medicaid Services"
+  },
+  "crosscountry consulting|director - financial due diligence analytics": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Director - Financial Due Diligence Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "erg (eastern research group)|occupational safety and health data analyst": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Occupational Safety and Health Data Analyst",
+    "org": "ERG (Eastern Research Group)"
+  },
+  "erg (eastern research group)|senior environmental engineer or scientist (site remediation)": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Senior Environmental Engineer or Scientist (Site Remediation)",
+    "org": "ERG (Eastern Research Group)"
+  },
+  "erg (eastern research group)|power platform management analyst / sharepoint site owner": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Power Platform Management Analyst / SharePoint Site Owner",
+    "org": "ERG (Eastern Research Group)"
+  },
+  "erg (eastern research group)|clean air act engineer": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Clean Air Act Engineer",
+    "org": "ERG (Eastern Research Group)"
+  },
+  "headquarters, nasa|information technology specialist (data scientist) (direct hire)": {
+    "first_seen": "2026-06-01 06:44 AM",
+    "title": "Information Technology Specialist (Data Scientist) (Direct Hire)",
+    "org": "Headquarters, NASA"
+  },
+  "department of war education activity (dod)|data scientist": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Data Scientist",
+    "org": "Department of War Education Activity (DoD)"
+  },
+  "accenture federal services|senior ai/ml & data engineer": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Senior AI/ML & Data Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data & automation engineer": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Data & Automation Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "u.s. joint counter (usajobs)|supervisory operations research analyst": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Supervisory Operations Research Analyst",
+    "org": "U.S. Joint Counter (USAJobs)"
+  },
+  "organization of the joint chiefs of staff (usajobs)|operations research analyst": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Operations Research Analyst",
+    "org": "Organization of the Joint Chiefs of Staff (USAJobs)"
+  },
+  "accenture federal services|data strategy and governance lead": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Data Strategy and Governance Lead",
+    "org": "Accenture Federal Services"
+  },
+  "crosscountry consulting (mclean va)|associate director \u2013 data strategy, enterprise reporting and implementation": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Associate Director \u2013 Data Strategy, Enterprise Reporting and Implementation",
+    "org": "CrossCountry Consulting (McLean VA)"
+  },
+  "u.s. army training and doctrine command (usajobs)|supervisory operations research analyst": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Supervisory Operations Research Analyst",
+    "org": "U.S. Army Training and Doctrine Command (USAJobs)"
+  },
+  "joint activities / nsa (usajobs)|it specialist (data management)": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "IT Specialist (Data Management)",
+    "org": "Joint Activities / NSA (USAJobs)"
+  },
+  "centers for medicare & medicaid services (usajobs)|supervisory it specialist (systems analysis)": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Supervisory IT Specialist (Systems Analysis)",
+    "org": "Centers for Medicare & Medicaid Services (USAJobs)"
+  },
+  "crosscountry consulting (mclean va)|associate director \u2013 financial due diligence analytics": {
+    "first_seen": "2026-06-03 06:13 AM",
+    "title": "Associate Director \u2013 Financial Due Diligence Analytics",
+    "org": "CrossCountry Consulting (McLean VA)"
+  },
+  "accenture federal services|data science practitioner": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Data Science Practitioner",
+    "org": "Accenture Federal Services"
+  },
+  "excella|senior data visualization developer": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Senior Data Visualization Developer",
+    "org": "Excella"
+  },
+  "erg (eastern research group)|water engineer and lca analyst": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Water Engineer and LCA Analyst",
+    "org": "ERG (Eastern Research Group)"
+  },
+  "crosscountry consulting|director \u2013 financial due diligence analytics": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Director \u2013 Financial Due Diligence Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "crosscountry consulting|associate director \u2013 private equity analytics": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Associate Director \u2013 Private Equity Analytics",
+    "org": "CrossCountry Consulting"
+  },
+  "consumer product safety commission|ai/ml engineer": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "AI/ML Engineer",
+    "org": "Consumer Product Safety Commission"
+  },
+  "centers for medicare & medicaid services|it specialist (systems analysis)": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "IT Specialist (Systems Analysis)",
+    "org": "Centers for Medicare & Medicaid Services"
+  },
+  "national institute of standards and technology (nist)|physical scientist (technical program analyst)": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Physical Scientist (Technical Program Analyst)",
+    "org": "National Institute of Standards and Technology (NIST)"
+  },
+  "customs and border protection|data scientist": {
+    "first_seen": "2026-06-06 08:13 AM",
+    "title": "Data Scientist",
+    "org": "Customs and Border Protection"
+  },
+  "erg (eastern research group, arlington va)|occupational safety and health data analyst": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "Occupational Safety and Health Data Analyst",
+    "org": "ERG (Eastern Research Group, Arlington VA)"
+  },
+  "erg (eastern research group, arlington va)|power platform management analyst / sharepoint site owner": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "Power Platform Management Analyst / SharePoint Site Owner",
+    "org": "ERG (Eastern Research Group, Arlington VA)"
+  },
+  "accenture federal services|sap data scientist": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "SAP Data Scientist",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|sap data governance manager": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "SAP Data Governance Manager",
+    "org": "Accenture Federal Services"
+  },
+  "erg (eastern research group, arlington va)|senior environmental engineer or scientist (site remediation)": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "Senior Environmental Engineer or Scientist (Site Remediation)",
+    "org": "ERG (Eastern Research Group, Arlington VA)"
+  },
+  "food safety and inspection service|chief data scientist": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "Chief Data Scientist",
+    "org": "Food Safety and Inspection Service"
+  },
+  "hq usaf and support elements|program analyst": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "Program Analyst",
+    "org": "HQ USAF and Support Elements"
+  },
+  "mantech international (herndon va)|senior onestream consultant": {
+    "first_seen": "2026-06-08 07:49 AM",
+    "title": "Senior OneStream Consultant",
+    "org": "ManTech International (Herndon VA)"
+  },
+  "accenture federal services|data engineering lead": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Data Engineering Lead",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data engineer team lead": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Data Engineer Team Lead",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|sr. cloud data engineer": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Sr. Cloud Data Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|senior data & software engineer": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Senior Data & Software Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data engineer specialist": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Data Engineer Specialist",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|innovation and automation data senior analyst": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Innovation and Automation Data Senior Analyst",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|ai / ml associate manager": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "AI / ML Associate Manager",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|palantir data engineer": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Palantir Data Engineer",
+    "org": "Accenture Federal Services"
+  },
+  "accenture federal services|data catalog and governance associate manager": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Data Catalog and Governance Associate Manager",
+    "org": "Accenture Federal Services"
+  },
+  "erg (eastern research group, arlington va)|senior scientist/engineer": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Senior Scientist/Engineer",
+    "org": "ERG (Eastern Research Group, Arlington VA)"
+  },
+  "national oceanic and atmospheric administration|meteorologist": {
+    "first_seen": "2026-06-09 07:52 AM",
+    "title": "Meteorologist",
+    "org": "National Oceanic and Atmospheric Administration"
+  },
+  "defense threat reduction agency (dtra)|physical scientist": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Physical Scientist",
+    "org": "Defense Threat Reduction Agency (DTRA)"
+  },
+  "defense technology security administration|interdisciplinary": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Interdisciplinary",
+    "org": "Defense Technology Security Administration"
+  },
+  "defense information systems agency (disa)|operations research analyst": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Operations Research Analyst",
+    "org": "Defense Information Systems Agency (DISA)"
+  },
+  "accenture federal services|senior data scientist": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Senior Data Scientist",
+    "org": "Accenture Federal Services"
+  },
+  "office of the director of national intelligence (odni)|targeting analyst": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "TARGETING ANALYST",
+    "org": "Office of the Director of National Intelligence (ODNI)"
+  },
+  "office of the director of national intelligence (odni)|intelligence educator": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Intelligence Educator",
+    "org": "Office of the Director of National Intelligence (ODNI)"
+  },
+  "u.s. marine corps|it specialist (policy and planning)": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "IT Specialist (Policy and Planning)",
+    "org": "U.S. Marine Corps"
+  },
+  "national oceanic and atmospheric administration (noaa)|physical scientist / meteorologist / hydrologist": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Physical Scientist / Meteorologist / Hydrologist",
+    "org": "National Oceanic and Atmospheric Administration (NOAA)"
+  },
+  "commander, navy installations command|data scientist": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Data Scientist",
+    "org": "Commander, Navy Installations Command"
+  },
+  "excella|senior product / agile analyst": {
+    "first_seen": "2026-06-16 07:18 AM",
+    "title": "Senior Product / Agile Analyst",
+    "org": "Excella"
+  }
+}
